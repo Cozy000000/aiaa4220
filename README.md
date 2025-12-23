@@ -21,6 +21,60 @@ aiaa4220/
 └── README.md
 ```
 
+## Python Files Overview
+
+### Core Training & Prediction
+- **`train.py`**: Main training script for YOLO models with custom loss function and CBAM
+- **`predict.py`**: Generate predictions on test images, supports single model inference
+- **`predict_json.py`**: Convert predictions to JSON format for submission
+- **`evaluate.py`**: Evaluate model performance on validation/test sets
+
+### Hyperparameter Optimization
+- **`bayesian_hyperparameter_search.py`**: Bayesian optimization using Optuna for hyperparameters (learning rate, batch size, augmentation, etc.)
+- **`hyperparameter_optimization.py`**: Alternative hyperparameter search implementation
+- **`hyperparameter_search.py`**: Grid/random search for hyperparameters
+- **`bayesian_optimize_fusion_iou.py`**: Optimize IOU threshold for fusion/NMS
+
+### Ensemble & Voting
+- **`ensemble_predict.py`**: Main ensemble prediction script, combines multiple models using voting
+- **`ensemble_predict_enhanced.py`**: Enhanced ensemble with weighted voting
+- **`ensemble_predict_optimized.py`**: Optimized ensemble with configurable strategies
+
+### Data Preparation & Analysis
+- **`prepare_data.py`**: Prepare and validate dataset structure for YOLO training
+- **`check_data.py`**: Validate dataset integrity and check annotations
+- **`setup_val_test.py`**: Split and prepare validation/test datasets
+
+### Result Analysis & Visualization
+- **`compare_predictions.py`**: Compare predictions from different models
+- **`compare_training_results.py`**: Compare training metrics across experiments
+- **`compare_tta_configs.py`**: Compare test-time augmentation configurations
+- **`plot_bayesian_results.py`**: Visualize Bayesian optimization results
+- **`plot_bayesian_search.py`**: Plot hyperparameter search progress
+- **`plot_hyperparameter_search.py`**: Visualize hyperparameter search space
+- **`training_analysis.py`**: Analyze training logs and metrics
+- **`view_optimization_results.py`**: View and compare optimization results
+
+### Post-processing & Optimization
+- **`safe_postprocess.py`**: Safe post-processing for predictions (NMS, filtering)
+- **`simple_filter.py`**: Simple filtering for low-confidence predictions
+- **`test_postprocess.py`**: Test different post-processing strategies
+- **`grid_search_class_thresholds.py`**: Grid search for class-specific confidence thresholds
+- **`test_optimized_params.py`**: Test optimized parameters on validation set
+
+### Training Utilities
+- **`resume_training.py`**: Resume training from checkpoint
+- **`train_spatial_attention.py`**: Train YOLO with spatial attention mechanisms
+- **`monitor_training.py`**: Monitor training progress in real-time
+- **`quick_start.py`**: Quick start script for rapid prototyping
+
+### Model Variants
+- **`generate_variants.py`**: Generate model architecture variants for experimentation
+- **`test_on_val.py`**: Test trained models on validation set
+
+### Installation
+- **`install.py`**: Install dependencies and setup environment
+
 ## Key Components
 
 ### 1. Models Used
@@ -33,11 +87,11 @@ aiaa4220/
 - Optimized for the specific dataset characteristics
 
 ### 3. Hyperparameter Optimization
-- `bayesian_hyperparameter_search.py`: Bayesian optimization using Optuna
+- Bayesian optimization using Optuna
 - Optimizes learning rate, batch size, augmentation parameters, etc.
 
 ### 4. Ensemble Prediction
-- Combines predictions from multiple models
+- Combines predictions from multiple models using voting
 - Improves robustness and accuracy
 
 ## Quick Start
