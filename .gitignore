@@ -1,0 +1,132 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+dist/
+build/
+*.egg
+
+# Virtual environments
+venv/
+env/
+ENV/
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Jupyter Notebooks
+.ipynb_checkpoints/
+
+# macOS
+.DS_Store
+__MACOSX/
+
+# YOLO specific
+runs/
+*.pt
+*.engine
+*.onnx
+*.tflite
+
+# Training outputs
+work_dirs/
+outputs/
+logs/
+*.log
+monitor.log
+fusion_iou_optimization.log
+optimization_*.log
+val_test.log
+yolo_*.log
+yolo12x_*.log
+
+# Results and temporary files
+fusion_iou_results/
+fusion_iou_search_results/
+optuna_results/
+.dist_test/
+._____temp/
+.msc
+.mv
+
+# Dataset - exclude images and labels (too large for git)
+resource/data/images/
+resource/data/labels/
+
+# Submission files - exclude all results
+submission*.csv
+
+# Test bbox outputs - exclude all results
+test.bbox*.json
+
+# Plots and visualizations
+*.png
+*.pdf
+
+# Configuration backups and results
+configuration.json
+bayesian_yolov12*.json
+
+# MM module (not using)
+resource/mm/
+
+# Zip files
+*.zip
+
+# Other project files not related to YOLO
+/anaconda3_2/
+/Anaconda3-*.sh
+/Miniconda3-*.sh
+/AIME2025/
+/aiaa4220_old/
+/CER/
+/CISC/
+/CISC_old/
+/CISC_PRO/
+/data/
+/EAGLE/
+/Forest-of-Thought/
+/Forest-of-Thought_v2/
+/grade-school-math/
+/graphs/
+/la-SD-SC-last/
+/llm-reasoners/
+/nltk_data/
+/python_project/
+/SD-SC/
+/TokenSkip/
+/tree-of-thought-llm/
+/tree-of-thought-llm-hpo/
+/xxx2/
+/xxxx/
+/YourStudentID_YourName_A2/
+
+# Root level scripts not related to YOLO
+/*.py
+!prepare_data.py
+/*.txt
+/*.sh
+/*.ipynb
+/*.sqlite3
+/*.linguapy
+/*.longget
+/output*/
+/Forest_output*.txt
+
+# Keep only essential documentation
+# Exclude most README files except main ones
+*_GUIDE.md
+*_SUMMARY.md
+*_REVIEW.md
+CHEATSHEET.txt
+COMPLETE_SOLUTION.txt
+CORRECT_ADVICE.txt
+FILES_OVERVIEW.md
+FILES_SUMMARY.md
